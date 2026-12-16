@@ -1,7 +1,11 @@
 {
   "sarkariresult-com-cm": {
-    "checkedAt": "2026-12-16T09:08:53.163Z",
+    "checkedAt": "2026-12-16T20:53:55.827Z",
     "links": [
+      {
+        "text": "RRB ALP CBAT Exam Result 2026 – Out",
+        "href": "https://sarkariresult.com.cm/railway-rrb-alp-2026/"
+      },
       {
         "text": "UPSSSC PET Revised Answer Key 2026",
         "href": "https://sarkariresult.com.cm/upsssc-pet-2026/"
@@ -83,8 +87,16 @@
         "href": "https://sarkariresult.com.cm/cisf-constable-driver-trade-test-dv-admit-card-2025/"
       },
       {
-        "text": "CISF Constable Fire Answer Key 2026 – Out",
-        "href": "https://sarkariresult.com.cm/cisf-constable-fire-dv-pet-pst-exam-date/"
+        "text": "Railway RRB Station Master Exam Date 2026",
+        "href": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/"
+      },
+      {
+        "text": "Railway RRB Isolated Categories Exam Date 2026 – Out",
+        "href": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/"
+      },
+      {
+        "text": "RSSB CET Graduate Level Exam Date 2026 – Out",
+        "href": "https://sarkariresult.com.cm/rssb-cet-graduate-level-2026/"
       },
       {
         "text": "UPSSSC Auditor / Assistant Accountant Admit Card 2026",
@@ -171,28 +183,16 @@
         "href": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/"
       },
       {
-        "text": "RSSB Clerk Jr-II / Junior Assistant Typing Test Admit Card 2026",
-        "href": "https://sarkariresult.com.cm/rssb-clerk-jr-ii-junior-assistant-2026/"
-      },
-      {
-        "text": "UPPSC Medical Officer & Other Post Exam City Details 2026",
-        "href": "https://sarkariresult.com.cm/uppsc-officer-other-posts-2026/"
-      },
-      {
-        "text": "NTA UGC NET JRF December Admit Card 2026",
-        "href": "https://sarkariresult.com.cm/nta-ugc-net-december-2026-2/"
-      },
-      {
         "text": "UP Police Constable Online Form 2026 (2954 Posts)",
         "href": "https://sarkariresult.com.cm/up-police-constable-2027/"
       },
       {
-        "text": "Bank of Maharashtra Generalist Officer Online Form 2026",
-        "href": "https://sarkariresult.com.cm/bank-of-maharashtra-generalist-officer-2026/"
+        "text": "Bihar BSEB DElEd 2027 Online Form – Date Extend",
+        "href": "https://sarkariresult.com.cm/bseb-deled-2027/"
       },
       {
-        "text": "Bihar BSEB DElEd 2027 Online Form – Last Date Today",
-        "href": "https://sarkariresult.com.cm/bseb-deled-2027/"
+        "text": "Bank of Maharashtra Generalist Officer Online Form 2026",
+        "href": "https://sarkariresult.com.cm/bank-of-maharashtra-generalist-officer-2026/"
       },
       {
         "text": "UPTET Exam 2027 Online Form",
@@ -275,6 +275,10 @@
         "href": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/"
       },
       {
+        "text": "HPPSC HPAS Answer Key 2026 – Out",
+        "href": "https://sarkariresult.com.cm/hppsc-hpas-2026/"
+      },
+      {
         "text": "NCL Assistant Foreman Answer Key 2026 – Out",
         "href": "https://sarkariresult.com.cm/ncl-foreman-2026/"
       },
@@ -309,10 +313,6 @@
       {
         "text": "Supreme Court SPA Answer Key 2026 – Out",
         "href": "https://sarkariresult.com.cm/supreme-court-spa-2026/"
-      },
-      {
-        "text": "RRB Paramedical Staff Answer Key 2026 – Out",
-        "href": "https://sarkariresult.com.cm/rrb-paramedical-staff-05-2026/"
       },
       {
         "text": "NIELIT CCC Online Form, Admit Card, Result 2026",
@@ -475,10 +475,6 @@
         "href": "https://sarkariresult.com.cm/up-budaun-ecce-educator-2026/"
       },
       {
-        "text": "Railway RRB Isolated Categories Online Form 2026",
-        "href": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/"
-      },
-      {
         "text": "UPPSC Various Posts Online Form 2026",
         "href": "https://sarkariresult.com.cm/uppsc-various-posts-2026/"
       },
@@ -499,7 +495,7 @@
         "href": "https://sarkariresult.com.cm/2026-bank-of-baroda-lbo-aug26/"
       },
       {
-        "text": "Sarkari Exam",
+        "text": "Jobs",
         "href": "https://sarkariresult.com.cm/#"
       },
       {
@@ -2753,6 +2749,10 @@
       },
       "https://sarkariresult.com.cm/bank-of-maharashtra-generalist-officer-2026/": {
         "failedAt": "2026-12-16T09:08:53.160Z",
+        "error": "AI extraction failed after 3 attempts: Failed to perform inference: an HTTP error occurred when requesting the provider."
+      },
+      "https://sarkariresult.com.cm/rssb-cet-graduate-level-2026/": {
+        "failedAt": "2026-12-16T20:53:55.824Z",
         "error": "AI extraction failed after 3 attempts: Failed to perform inference: an HTTP error occurred when requesting the provider."
       }
     }
