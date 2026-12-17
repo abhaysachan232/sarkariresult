@@ -1,10 +1,18 @@
 {
   "sarkariresult-com-cm": {
-    "checkedAt": "2026-12-17T14:54:45.673Z",
+    "checkedAt": "2026-12-17T20:20:44.897Z",
     "links": [
+      {
+        "text": "UPSSSC Lekhpal Final Result 2026 – Out",
+        "href": "https://sarkariresult.com.cm/upsssc-lekhpal-2026/"
+      },
       {
         "text": "IBPS Clerk (CSA) 16th Pre Result 2026 – Out",
         "href": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/"
+      },
+      {
+        "text": "UPSSSC Junior Engineer JE (Agriculture) Eligibility Result 2026",
+        "href": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-agriculture-2026/"
       },
       {
         "text": "UPSC Engineering Services Final Result 2026",
@@ -77,14 +85,6 @@
       {
         "text": "Union Bank Specialist Officer SO Result 2026",
         "href": "https://sarkariresult.com.cm/union-bank-so-2026/"
-      },
-      {
-        "text": "UPESSC UP Primary Teacher Answer Key 2026 – Out",
-        "href": "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026/"
-      },
-      {
-        "text": "SSC CPO SI 2025 Paper-II Answer Key – Out",
-        "href": "https://sarkariresult.com.cm/ssc-cpo-si-paper-i-2025/"
       },
       {
         "text": "UPSSSC Livestock Extension Officer Admit Card 2026",
@@ -183,8 +183,12 @@
         "href": "https://sarkariresult.com.cm/upsc-epfo-2026/"
       },
       {
-        "text": "UP Police SI Confidential, ASI Clerk & ASI Accounts Online Form 2026",
+        "text": "UP Police SI Confidential, ASI Clerk & ASI Accounts Online Form 2026 – Start",
         "href": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/"
+      },
+      {
+        "text": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form – Start",
+        "href": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/"
       },
       {
         "text": "UP Police Constable Online Form 2026 (2954 Posts)",
@@ -221,10 +225,6 @@
       {
         "text": "UP Police SI Online Form 2026 (1668 Posts)",
         "href": "https://sarkariresult.com.cm/up-police-si-2027/"
-      },
-      {
-        "text": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
-        "href": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/"
       },
       {
         "text": "RRC ER Apprentice Online Form 2026 (3304 Posts)",
@@ -387,10 +387,6 @@
         "href": "https://sarkariresult.com.cm/itbp-hc-motor-mechanic-2026/"
       },
       {
-        "text": "UPSSSC Junior Engineer JE (Agriculture) Online Form 2026",
-        "href": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-agriculture-2026/"
-      },
-      {
         "text": "UKSSSC Group C Various Post Online Form 2026",
         "href": "https://sarkariresult.com.cm/uksssc-group-c-2026/"
       },
@@ -503,7 +499,7 @@
         "href": "https://sarkariresult.com.cm/2026-bank-of-baroda-lbo-aug26/"
       },
       {
-        "text": "Jobs",
+        "text": "Sarkari Exam",
         "href": "https://sarkariresult.com.cm/#"
       },
       {
@@ -797,11 +793,6 @@
         "jobId": 267,
         "slug": "mppsc-assistant-town-planner-recruitment-2026",
         "processedAt": "2026-09-11T08:53:19.823Z"
-      },
-      "https://sarkariresult.com.cm/upsssc-lekhpal-2026/": {
-        "jobId": 269,
-        "slug": "upsssc-lekhpal-2026-recruitment",
-        "processedAt": "2026-09-11T16:01:06.451Z"
       },
       "https://sarkariresult.com.cm/rpsc-factories-boiler-inspector-2025/": {
         "jobId": 271,
@@ -2773,6 +2764,10 @@
       },
       "https://sarkariresult.com.cm/haryana-htet-2027/": {
         "failedAt": "2026-12-17T14:54:45.670Z",
+        "error": "AI extraction failed after 3 attempts: Failed to perform inference: an HTTP error occurred when requesting the provider."
+      },
+      "https://sarkariresult.com.cm/upsssc-lekhpal-2026/": {
+        "failedAt": "2026-12-17T20:20:44.894Z",
         "error": "AI extraction failed after 3 attempts: Failed to perform inference: an HTTP error occurred when requesting the provider."
       }
     }
