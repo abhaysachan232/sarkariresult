@@ -1,7 +1,11 @@
 {
   "sarkariresult-com-cm": {
-    "checkedAt": "2026-12-19T04:07:37.140Z",
+    "checkedAt": "2026-12-19T13:53:47.816Z",
     "links": [
+      {
+        "text": "RRB Section Controller Result 2026 – Out",
+        "href": "https://sarkariresult.com.cm/rrb-section-controller-03-2026/"
+      },
       {
         "text": "RRB NTPC Graduate Level Final Result 2026 – Out",
         "href": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/"
@@ -9,10 +13,6 @@
       {
         "text": "SSC MTS / Havaldar FRTA Result 2026 – Out",
         "href": "https://sarkariresult.com.cm/ssc-mts-havaldar-2026/"
-      },
-      {
-        "text": "RRB Section Controller Result 2026 – Out",
-        "href": "https://sarkariresult.com.cm/rrb-section-controller-03-2026/"
       },
       {
         "text": "Indian Airforce Group Y/ Medical Assistant Airmen Intake 02/2027 Result – Out",
@@ -95,20 +95,20 @@
         "href": "https://sarkariresult.com.cm/rssb-reet-mains-upper-teacher-2026/"
       },
       {
-        "text": "UPSSSC Computer Operator Admit Card 2026",
-        "href": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/"
+        "text": "RRB NTPC Graduate Level Admit Card 2026 – Out",
+        "href": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/"
       },
       {
-        "text": "Supreme Court SCI Court Assistant Admit Card 2026",
-        "href": "https://sarkariresult.com.cm/supreme-court-assistant-2026/"
-      },
-      {
-        "text": "Haryana HTET Admit Card 2026",
+        "text": "Haryana HTET Admit Card 2026 – Out",
         "href": "https://sarkariresult.com.cm/haryana-htet-online-form-2026/"
       },
       {
-        "text": "Railway RRB Station Master Exam Date 2026",
-        "href": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/"
+        "text": "UKPSC Lower PCS Pre Admit Card 2026",
+        "href": "https://sarkariresult.com.cm/ukpsc-lower-pcs-2026/"
+      },
+      {
+        "text": "ISRO URSC Various Post Exam City Details 2026",
+        "href": "https://sarkariresult.com.cm/isro-ursc-various-post-2026/"
       },
       {
         "text": "SSC CHSL 10+2 Tier-I Admit Card 2026",
@@ -119,12 +119,20 @@
         "href": "https://sarkariresult.com.cm/upessc-up-tgt-2026/"
       },
       {
-        "text": "CTET Exam Admit Card 2026",
-        "href": "https://sarkariresult.com.cm/ctet-september-2026/"
+        "text": "UPSSSC Computer Operator Admit Card 2026",
+        "href": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/"
       },
       {
-        "text": "RRB NTPC Graduate Level Exam City Details 2026",
-        "href": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/"
+        "text": "Supreme Court SCI Court Assistant Admit Card 2026",
+        "href": "https://sarkariresult.com.cm/supreme-court-assistant-2026/"
+      },
+      {
+        "text": "Railway RRB Station Master Exam Date 2026",
+        "href": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/"
+      },
+      {
+        "text": "CTET Exam Admit Card 2026",
+        "href": "https://sarkariresult.com.cm/ctet-september-2026/"
       },
       {
         "text": "UPSSSC Livestock Extension Officer Admit Card 2026",
@@ -133,10 +141,6 @@
       {
         "text": "UPSSSC Veterinary Pharmacist Admit Card 2026",
         "href": "https://sarkariresult.com.cm/upsssc-veterinary-pharmacist-2026/"
-      },
-      {
-        "text": "ISRO URSC Various Post Exam Date 2026",
-        "href": "https://sarkariresult.com.cm/isro-ursc-various-post-2026/"
       },
       {
         "text": "RPSC APO Mains Exam Date 2026",
@@ -183,36 +187,24 @@
         "href": "https://sarkariresult.com.cm/nicl-ao-2026/"
       },
       {
-        "text": "CWC Assistant Manager & Junior Executive Admit Card 2026",
-        "href": "https://sarkariresult.com.cm/cwc-assistant-manager-junior-executive-2026/"
-      },
-      {
-        "text": "UP PGT Teacher Admit Card 2026",
-        "href": "https://sarkariresult.com.cm/up-pgt-teacher-2026/"
-      },
-      {
         "text": "Railway RRB Group D Online Form 2027 (35,600 Posts)",
         "href": "https://sarkariresult.com.cm/rrb-group-d-2027/"
-      },
-      {
-        "text": "UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 – Start",
-        "href": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/"
       },
       {
         "text": "UP Police Constable Online Form 2026 (2954 Posts)",
         "href": "https://sarkariresult.com.cm/up-police-constable-2027/"
       },
       {
-        "text": "AFCAT 01/2027 Batch Online Form – Last Date Today",
-        "href": "https://sarkariresult.com.cm/afcat-01-2027-nov26/"
-      },
-      {
-        "text": "HTET Online Form 2027 – Start",
-        "href": "https://sarkariresult.com.cm/haryana-htet-2027/"
+        "text": "UP Police SI Confidential ASI Clerk, Accounts Online Form 2026",
+        "href": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/"
       },
       {
         "text": "UPTET Exam 2027 Online Form",
         "href": "https://sarkariresult.com.cm/uptet-2027-feb-exam/"
+      },
+      {
+        "text": "HTET Online Form 2027 – Start",
+        "href": "https://sarkariresult.com.cm/haryana-htet-2027/"
       },
       {
         "text": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form – Start",
@@ -285,6 +277,10 @@
       {
         "text": "BPSC District Arts & Culture Officer Online Form 2026",
         "href": "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/"
+      },
+      {
+        "text": "BPSC Exploration & Excavation Officer/Assistant Director Online Form 2026",
+        "href": "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/"
       },
       {
         "text": "RSSB CET 12th Level Answer Key 2026",
@@ -507,7 +503,7 @@
         "href": "https://sarkariresult.com.cm/2026-bank-of-baroda-lbo-aug26/"
       },
       {
-        "text": "Jobs",
+        "text": "admit card",
         "href": "https://sarkariresult.com.cm/#"
       },
       {
