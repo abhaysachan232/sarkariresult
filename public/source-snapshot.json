@@ -1,6 +1,6 @@
 {
   "sarkariresult-com-cm": {
-    "checkedAt": "2026-12-24T15:29:02.263Z",
+    "checkedAt": "2026-12-24T21:05:04.316Z",
     "links": [
       {
         "text": "Delhi High Court SPA Typing Test Result 2026",
@@ -187,6 +187,10 @@
         "href": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/"
       },
       {
+        "text": "Indian Navy SSC Officer January 2028 Batch Online Form",
+        "href": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/"
+      },
+      {
         "text": "HTET Online Form 2027 – Re-Open",
         "href": "https://sarkariresult.com.cm/haryana-htet-2027/"
       },
@@ -279,10 +283,6 @@
         "href": "https://sarkariresult.com.cm/bank-of-maharashtra-generalist-officer-2026/"
       },
       {
-        "text": "BPSC Agriculture Various Post Online Form 2026",
-        "href": "https://sarkariresult.com.cm/bpsc-agriculture-various-post-2026/"
-      },
-      {
         "text": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
         "href": "https://sarkariresult.com.cm/jhtet-online-form-2026/"
       },
@@ -343,6 +343,10 @@
         "href": "https://sarkariresult.com.cm/up-police-upprpb-one-time-registration-otr-online-form-2025/"
       },
       {
+        "text": "KVS Class 1 Online Form 2027",
+        "href": "https://sarkariresult.com.cm/kvs-class-1-2027/"
+      },
+      {
         "text": "NTA CMAT 2027 Online Form – Last Date Today",
         "href": "https://sarkariresult.com.cm/nta-cmat-2027/"
       },
@@ -369,10 +373,6 @@
       {
         "text": "MUIT Diploma Admissions Online Form 2025",
         "href": "https://sarkariresult.com.cm/muit-diploma-admissions-online-form-2025/"
-      },
-      {
-        "text": "MUIT Noida MAJMC, BAJMC, Bachelor of Animation Online Form 2025",
-        "href": "https://sarkariresult.com.cm/muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025/"
       },
       {
         "text": "UPSSSC Junior Engineer JE (Electrical) Online Form 2026",
@@ -495,7 +495,7 @@
         "href": "https://sarkariresult.com.cm/2026-bank-of-baroda-lbo-aug26/"
       },
       {
-        "text": "Jobs",
+        "text": "admit card",
         "href": "https://sarkariresult.com.cm/#"
       },
       {
@@ -2810,6 +2810,14 @@
       },
       "https://sarkariresult.com.cm/allahabad-high-court-uphjs-2027/": {
         "failedAt": "2026-12-24T15:29:02.260Z",
+        "error": "AI extraction failed after 3 attempts: Failed to perform inference: an HTTP error occurred when requesting the provider."
+      },
+      "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/": {
+        "failedAt": "2026-12-24T21:05:02.102Z",
+        "error": "AI extraction failed after 3 attempts: Failed to perform inference: an HTTP error occurred when requesting the provider."
+      },
+      "https://sarkariresult.com.cm/kvs-class-1-2027/": {
+        "failedAt": "2026-12-24T21:05:04.312Z",
         "error": "AI extraction failed after 3 attempts: Failed to perform inference: an HTTP error occurred when requesting the provider."
       }
     }
